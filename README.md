@@ -14,7 +14,7 @@ Jeu d'aventure interactif où le joueur fait des choix qui mènent à différent
 
 \- JavaScript
 
-
+j'aime le chocolat
 
 \## Lancer le jeu
 
