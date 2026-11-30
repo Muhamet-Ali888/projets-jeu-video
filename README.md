@@ -24,6 +24,7 @@ Télécharger le dépôt, puis ouvrir le fichier `index.html` dans un navigateur
 
 \## Aperçu
 
+![Capture du jeu](docs/capture.png)
 
 
 !\[Capture du jeu](docs/capture.png)
